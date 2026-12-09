@@ -38,7 +38,7 @@
 - [Storybook: build bulletproof UI components faster](https://storybook.js.org)
 - [React-hook-form: performance, flexible and extensible forms with easy-to-use validation](https://www.react-hook-form.com/)
 - [react-testing: simple and complete testing utilities that encourage good testing practices](https://testing-library.com/)
-- [React-query: performant and powerful data synchronization for React](https://react-query.tanstack.com/)
+- [React-query: performant and powerful data synchronization for React](https://tanstack.com/query/latest)
 
 ## 📝 Project Summary
 
